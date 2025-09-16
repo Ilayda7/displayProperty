@@ -1,0 +1,15 @@
+div {
+    background-color: hsl(0, 56%, 63%);
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    visibility: hidden;
+}
+span {
+    background-color: hsl(204, 73%, 58%);
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+}
+
+/*so there is inline-block, block, inline, none, visibility hidden*/
